@@ -2,7 +2,7 @@
 
 ## 🌿 Branch Naming
 
-1. Branch names follow this rule:
+1. **Branch naming:** Follow this format:
 
     ```js
     (feature|evol|fix|refactor)/(issue-number-or-brief-description)/short-descriptive-title
@@ -18,7 +18,7 @@
     refactor/reorganize-css-guidelines-for-clarity
     ```
 
-2. Each branch should focus on one type of change (feature, enhancement, fix, or refactor) and relate to a specific guideline/checklist.
+2. **Single responsibility:** Each branch should focus on one type of change (feature, enhancement, fix, or refactor) and relate to a specific guideline/checklist.
 
 ## 💬 Commits
 
@@ -54,7 +54,7 @@
 
 ## 🔄 Pull Requests
 
-1. The title of a Pull Request follows this rule:
+1. **Title and Description:** The title of a Pull Request follows this rule:
 
     ```js
     [FEATURE]: for a new feature
@@ -84,6 +84,6 @@
     This PR introduces a new section to the "gems" repository on best practices for using React Hooks. This addition is motivated by the increasing popularity of Hooks as the preferred way to manage state and side effects in React components.
     ```
 
-4. **Code review:** Assign at least one reviewer with expertise in the relevant area. Ensure approval before merging.
+2. **Code review:** Assign at least one reviewer with expertise in the relevant area. Ensure approval before merging.
 
-5. **Labels:** Use labels to indicate the type of change (e.g., "React," "Angular," "Security," "Accessibility") and the status of a PR (e.g., "needs review," "approved," "work in progress").
+3. **Labels:** Use labels to indicate the type of change (e.g., "React," "Angular," "Security," "Accessibility") and the status of a PR (e.g., "needs review," "approved," "work in progress").
