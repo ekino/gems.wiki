@@ -8,21 +8,21 @@ At Ekino, we strive to maintain the highest standards in our codebases. This rep
 
 ## Checklists
 
-- [React](https://github.com/ekino/gems/react/README.md)
-- [Angular](https://github.com/ekino/gems/angular/README.md)
-- [JavaScript](https://github.com/ekino/gems/javascript/README.md)
-- [TypeScript](https://github.com/ekino/gems/typescript/README.md)
-- [W3C](https://github.com/ekino/gems/w3c/README.md)
-- [A11y (Accessibility)](https://github.com/ekino/gems/a11y/README.md)
-- [Architecture](https://github.com/ekino/gems/architecture/README.md)
-- [Security](https://github.com/ekino/gems/security/README.md)
-- [Tools and Linters](https://github.com/ekino/gems/tools-linters/README.md)
+- [React](https://github.com/ekino/gems/blob/main/react/README.md)
+- [Angular](https://github.com/ekino/gems/blob/main/angular/README.md)
+- [JavaScript](https://github.com/ekino/gems/blob/main/javascript/README.md)
+- [TypeScript](https://github.com/ekino/gems/blob/main/typescript/README.md)
+- [W3C](https://github.com/ekino/gems/blob/main/w3c/README.md)
+- [A11y (Accessibility)](https://github.com/ekino/gems/blob/main/a11y/README.md)
+- [Architecture](https://github.com/ekino/gems/blob/main/architecture/README.md)
+- [Security](https://github.com/ekino/gems/blob/main/security/README.md)
+- [Tools and Linters](https://github.com/ekino/gems/blob/main/tools-linters/README.md)
 
 ## Contributing
 We welcome contributions to **Ekino Gems**. Please read our [Contribution Guide](https://github.com/ekino/gems/wiki/Contribution-Guide) for details on how to contribute.
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/ekino/gems/LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/ekino/gems/blob/main/LICENSE) file for details.
 
 ---
 
