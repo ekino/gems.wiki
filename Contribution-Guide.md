@@ -56,7 +56,7 @@
 
 1. **Title and Description:** The title of a Pull Request follows this rule:
 
-    ```js
+    ```
     [FEATURE]: for a new feature
     [EVOL]: for an enhancement
     [FIX]: for a bug fix
