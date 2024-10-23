@@ -4,7 +4,7 @@
 
 1. **Branch naming:** Follow this format:
 
-    ```js
+    ```
     (feature|evol|fix|refactor)/(issue-number-or-brief-description)/short-descriptive-title
     ```
 
@@ -33,7 +33,7 @@
 
     Examples:
 
-    ```
+    ```js
     [FEATURE]: Add new React Hooks best practices
     [EVOL]: Update Angular security checklist with latest recommendations
     [FIX]: Correct broken link in WCAG guidelines
@@ -44,7 +44,7 @@
 
 3. **Commit organization:**  Order commits logically within a PR. For example:
 
-    ```
+    ```js
     [FEATURE]: Add basic structure for React Hooks best practices section
     [FEATURE]: Add guideline for useState Hook
     [EVOL]: Enhance useState guideline with common patterns
