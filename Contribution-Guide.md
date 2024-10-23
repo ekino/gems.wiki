@@ -24,7 +24,7 @@
 
 1. **Commit messages:**  Follow this format:
 
-    ```js
+    ```
     [FEATURE]: concise description of the added feature
     [EVOL]: concise description of the enhancement made
     [FIX]: concise description of the bug fix
